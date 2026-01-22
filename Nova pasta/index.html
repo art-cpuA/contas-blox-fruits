@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Loja Blox Fruits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Loja Blox Fruits</h1>
+
+  <button onclick="compartilharSite()" class="btn-compartilhar">
+    📤 Compartilhar loja
+  </button>
+
+  <div class="produto">
+    <h2>Conta Blox Fruits</h2>
+    <p>Nível: <strong>Aleatório</strong></p>
+    <p>Preço: <strong>R$ 2,00</strong></p>
+    <button onclick="adicionarAoCarrinho()">Comprar</button>
+  </div>
+
+  <h2>Carrinho</h2>
+  <ul id="lista-carrinho"></ul>
+  <p>Total: R$ <span id="total">0.00</span></p>
+
+  <button onclick="mostrarPagamento()">Pagar</button>
+
+  <div id="pagamento" style="display:none;">
+    <h2>Pagamento via Pix</h2>
+
+    <p><strong>Chave Pix:</strong></p>
+    <p id="chave-pix">arthurrodriguesalv15@gmail.com</p>
+
+    <p><strong>Valor:</strong> R$ <span id="valor-pix">0.00</span></p>
+
+    <button onclick="abrirBanco()">Já copiei a chave Pix</button>
+
+    <br><br>
+
+    <button id="btn-ja-paguei" onclick="confirmarPagamento()" style="display:none;">
+      Já paguei
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
